@@ -134,12 +134,14 @@
       <img src="https://cdn.simpleicons.org/termius/00BCD4" height="30" alt="termius logo" title="Termius" />
     </td>
   </tr>
-  <tr>
-    <td valign="middle"><strong>🐧 Operating Systems & Embedded</strong></td>
+   <tr>
+    <td valign="middle"><strong>🐧 SO & Embarcados</strong></td>
     <td valign="middle">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" height="30" alt="Linux" title="Linux" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg" height="30" alt="linux logo" title="Linux" />
       <img width="12" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="Arduino" title="Arduino" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="arduino logo" title="Arduino" />
+      <img width="12" />
+      <img src="https://cdn.simpleicons.org/espressif/E7352C" height="30" alt="esp logo" title="ESP32 / ESP8266 (Espressif)" />
     </td>
   </tr>
 </table>
